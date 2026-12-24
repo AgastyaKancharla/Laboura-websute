@@ -93,7 +93,7 @@ if (sec){
         { draw: x => { for (let t = 0; t <= 1.0001; t += 1 / 16){ const px = 260 + t * 330, py = 470 - Math.sin(t * Math.PI) * 120; x.beginPath(); x.arc(px, py, 9, 0, Math.PI * 2); x.fill(); } }, col: 2 },
         { draw: x => { x.font = `800 92px ${FONT}`; x.fillText('2 km', 300, 250); }, col: 2 }], n), 1),
       fit(sample(820, 600, [{ draw: x => { x.translate(300, 70); x.scale(1.04, 1.04); drawShop(x); }, col: 1 }, { draw: x => { x.translate(10, 10); x.scale(.98, .98); drawPerson('wave')(x); }, col: 0 }], n), .98),
-      fit(sample(measure(['30 days.', '₹499 back.'], T), th, [{ draw: text(['30 days.'], T), col: 2 }, { draw: x => { x.translate(0, T * 1.12); text(['₹499 back.'], T)(x); }, col: 0 }], n), mobile ? 1 : .96)
+      fit(sample(measure(['3 more, or', '₹499 back.'], T), th, [{ draw: text(['3 more, or'], T), col: 2 }, { draw: x => { x.translate(0, T * 1.12); text(['₹499 back.'], T)(x); }, col: 0 }], n), mobile ? 1 : .96)
     ];
   }
   function buildBiz(n){
