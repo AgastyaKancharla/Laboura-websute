@@ -1,6 +1,6 @@
 # Laboura website
 
-Static website for Laboura: jobs near home for job seekers, and verified staff for businesses.
+Static website for Laboura: jobs near home for job seekers, and ID-checked staff for businesses.
 
 - Plain HTML, CSS and JavaScript. No build step.
 - Deploy on Vercel as a static site (framework preset: Other, no build command, output directory: root).

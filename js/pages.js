@@ -155,7 +155,7 @@ const bizText = () => { const b = LB_BIZ, r = BROLES[b.role] || BROLES.cook, wor
   return { n: b.n, word, nwho: `${b.n} ${word}`, city: b.city, placeA: r[0], sector: r[1], salary: inr(b.salary), fee: inr(Math.round(b.salary * 0.15)), feeN: Math.round(b.salary * 0.15) }; };
 function applyBiz(){
   const t = bizText();
-  $$('[data-b]').forEach(el => { const k = el.dataset.b; const v = k === 'nwho' && el.closest('.jh-out') ? `${t.n} checked ${t.word}` : t[k]; if (v != null && el.textContent !== String(v)) el.textContent = v; });
+  $$('[data-b]').forEach(el => { const k = el.dataset.b; const v = k === 'nwho' && el.closest('.jh-out') ? `${t.n} ID-checked ${t.word}` : t[k]; if (v != null && el.textContent !== String(v)) el.textContent = v; });
   const msg = encodeURIComponent(`Hi Laboura, I need ${t.nwho} in ${t.city}.`);
   $$('a[href^="https://wa.me/"]').forEach(a => { if (!a.closest('.bn')) a.href = `${WA}?text=${msg}`; });
   document.dispatchEvent(new CustomEvent('lb:biz', { detail: t }));
@@ -193,7 +193,7 @@ if (bzh){
 /* ---------- Businesses: a candidate moves across the board ---------- */
 const bb = $('.bb');
 if (bb){
-  const cols = $$('.bb-cols li', bb), card = $('.bb-card', bb), tag = $('em', card), tags = ['Called', 'Checked', 'Interview', 'Joined', 'Covered'];
+  const cols = $$('.bb-cols li', bb), card = $('.bb-card', bb), tag = $('em', card), tags = ['Called', 'ID checked', 'Interview', 'Joined', 'Covered'];
   loops.push(() => {
     if (innerWidth <= 860) return;
     const p = reduce ? 1 : prog(bb), x = p * (cols.length - 1), k = Math.round(x);
