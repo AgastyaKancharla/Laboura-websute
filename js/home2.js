@@ -104,8 +104,8 @@ requestAnimationFrame(frame);
     dots.forEach((d, j) => d.classList.toggle('on', j === i));
     btns[0].disabled = i === 0; btns[1].disabled = i === pages.length - 1;
     const t = tabs[i]; tabRow.scrollTo({ left: t.offsetLeft - (tabRow.clientWidth - t.offsetWidth) / 2, behavior: reduce ? 'auto' : 'smooth' });
-    const name = t.querySelector('b').textContent, open = t.querySelector('span').textContent;
-    now.innerHTML = `<b>${name}</b> <span>${open} jobs open</span>`;
+    const name = t.querySelector('b').textContent;
+    now.innerHTML = `<b>${name}</b> <span>Swipe for more work</span>`;
     if (inView) reveal(pages[i]);
   }
   const which = () => Math.round(wrap.scrollLeft / wrap.clientWidth);
